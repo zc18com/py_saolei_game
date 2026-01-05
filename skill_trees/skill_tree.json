@@ -1,0 +1,102 @@
+{
+  "skill_points": 1845,
+  "total_skill_points_earned": 1845,
+  "skills": {
+    "radar_enhancement": {
+      "skill_type": "radar_enhancement",
+      "name": "雷达增强",
+      "description": "增加雷达扫描范围",
+      "max_level": 5,
+      "base_cost": 100,
+      "requirements": [],
+      "current_level": 0
+    },
+    "safe_step_master": {
+      "skill_type": "safe_step_master",
+      "name": "安全步大师",
+      "description": "增加安全步的使用次数",
+      "max_level": 5,
+      "base_cost": 100,
+      "requirements": [],
+      "current_level": 0
+    },
+    "extra_life_pro": {
+      "skill_type": "extra_life_pro",
+      "name": "额外生命专业版",
+      "description": "减少额外生命的冷却时间",
+      "max_level": 5,
+      "base_cost": 150,
+      "requirements": [],
+      "current_level": 0
+    },
+    "time_extension": {
+      "skill_type": "time_extension",
+      "name": "时间延长",
+      "description": "增加时间限制",
+      "max_level": 3,
+      "base_cost": 200,
+      "requirements": [],
+      "current_level": 0
+    },
+    "mine_detection": {
+      "skill_type": "mine_detection",
+      "name": "地雷检测",
+      "description": "提高地雷检测准确率",
+      "max_level": 3,
+      "base_cost": 150,
+      "requirements": [
+        "radar_enhancement"
+      ],
+      "current_level": 0
+    },
+    "shield_master": {
+      "skill_type": "shield_master",
+      "name": "护盾大师",
+      "description": "增加护盾持续时间",
+      "max_level": 3,
+      "base_cost": 150,
+      "requirements": [],
+      "current_level": 0
+    },
+    "scan_range": {
+      "skill_type": "scan_range",
+      "name": "扫描范围",
+      "description": "增加扫描方块的范围",
+      "max_level": 3,
+      "base_cost": 150,
+      "requirements": [
+        "mine_detection"
+      ],
+      "current_level": 0
+    },
+    "energy_boost": {
+      "skill_type": "energy_boost",
+      "name": "能量提升",
+      "description": "增加最大能量值",
+      "max_level": 5,
+      "base_cost": 100,
+      "requirements": [],
+      "current_level": 0
+    },
+    "quick_reveal": {
+      "skill_type": "quick_reveal",
+      "name": "快速揭示",
+      "description": "加快揭示方块的速度",
+      "max_level": 3,
+      "base_cost": 150,
+      "requirements": [
+        "energy_boost"
+      ],
+      "current_level": 0
+    },
+    "flag_master": {
+      "skill_type": "flag_master",
+      "name": "旗帜大师",
+      "description": "提高旗帜的准确性",
+      "max_level": 3,
+      "base_cost": 100,
+      "requirements": [],
+      "current_level": 0
+    }
+  }
+}

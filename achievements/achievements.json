@@ -1,0 +1,107 @@
+{
+  "first_win": {
+    "unlocked": true,
+    "progress": 1,
+    "unlocked_at": "2026-01-04T17:51:43.371148"
+  },
+  "win_10_games": {
+    "unlocked": false,
+    "progress": 1,
+    "unlocked_at": null
+  },
+  "win_100_games": {
+    "unlocked": false,
+    "progress": 1,
+    "unlocked_at": null
+  },
+  "easy_speed": {
+    "unlocked": true,
+    "progress": 30.0,
+    "unlocked_at": "2026-01-04T17:51:43.372658"
+  },
+  "medium_speed": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "hard_speed": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "survival_10_mines": {
+    "unlocked": true,
+    "progress": 10,
+    "unlocked_at": "2026-01-04T17:51:43.377284"
+  },
+  "survival_20_mines": {
+    "unlocked": false,
+    "progress": 15,
+    "unlocked_at": null
+  },
+  "puzzle_complete": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "puzzle_10_complete": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "time_travel_win": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "daily_challenge_win": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "daily_challenge_7_streak": {
+    "unlocked": true,
+    "progress": 7,
+    "unlocked_at": "2026-01-04T17:51:43.375761"
+  },
+  "daily_challenge_30_streak": {
+    "unlocked": false,
+    "progress": 7,
+    "unlocked_at": null
+  },
+  "use_safe_zone": {
+    "unlocked": true,
+    "progress": 1,
+    "unlocked_at": "2026-01-04T17:51:43.374209"
+  },
+  "use_teleport": {
+    "unlocked": true,
+    "progress": 1,
+    "unlocked_at": "2026-01-05T09:58:48.838244"
+  },
+  "use_scan": {
+    "unlocked": true,
+    "progress": 1,
+    "unlocked_at": "2026-01-05T09:59:00.021715"
+  },
+  "use_shield": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "no_flag_win": {
+    "unlocked": true,
+    "progress": 1,
+    "unlocked_at": "2026-01-04T17:51:43.372658"
+  },
+  "perfect_game": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  },
+  "all_difficulties": {
+    "unlocked": false,
+    "progress": 0.0,
+    "unlocked_at": null
+  }
+}
